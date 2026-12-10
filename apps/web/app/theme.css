@@ -1,0 +1,48 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+:root {
+  --surface-canvas: #0b1220;
+  --surface-panel: #141e2d;
+  --surface-raised: #1c2839;
+  --text-primary: #f3f6fc;
+  --text-muted: #a8b4c7;
+  --border-subtle: #354359;
+  --border-control: #76869e;
+  --brand-accent: #f97316;
+  --status-neutral: #93c5fd;
+  --status-success: #4ade80;
+  --status-warning: #facc15;
+  --status-danger: #fb7185;
+  --status-offline: #94a3b8;
+  --space-unit: 0.25rem;
+  --corner-panel: 1rem;
+  --corner-control: 0.625rem;
+  --elevation-panel: 0 1.125rem 2.5rem #03071152;
+  --type-family: system-ui, 'Segoe UI', sans-serif;
+  --font-status: clamp(2.5rem, 1.4rem + 4vw, 5.25rem);
+  --touch-target: 3rem;
+  --motion-fast: 160ms;
+  --motion-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme inline {
+  --color-canvas: var(--surface-canvas);
+  --color-panel: var(--surface-panel);
+  --color-raised: var(--surface-raised);
+  --color-foreground: var(--text-primary);
+  --color-muted: var(--text-muted);
+  --color-line: var(--border-subtle);
+  --color-brand: var(--brand-accent);
+  --color-status-neutral: var(--status-neutral);
+  --color-status-success: var(--status-success);
+  --color-status-warning: var(--status-warning);
+  --color-status-danger: var(--status-danger);
+  --color-status-offline: var(--status-offline);
+  --font-interface: var(--type-family);
+  --radius-panel: var(--corner-panel);
+  --radius-control: var(--corner-control);
+  --shadow-panel: var(--elevation-panel);
+  --spacing: var(--space-unit);
+}

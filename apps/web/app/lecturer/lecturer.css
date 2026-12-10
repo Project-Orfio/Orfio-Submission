@@ -1,0 +1,19 @@
+.lecturer-grid { display: grid; grid-template-columns: minmax(0, 40rem); gap: 1rem; align-items: start; }
+.lecturer-room { display: grid; gap: 1rem; }
+.lecturer-room .dashboard-facts { margin-block-start: .75rem; }
+.lecturer-card { display: grid; gap: .75rem; }
+.lecturer-card:not(.dashboard-panel) { max-inline-size: 32rem; }
+.lecturer-card p { margin: 0; }
+.lecturer-form { display: grid; gap: .75rem; }
+.lecturer input, .lecturer select, .lecturer button { box-sizing: border-box; min-block-size: var(--touch-target); min-inline-size: 0; border-radius: var(--corner-control); border: 1px solid var(--border-control); padding: .65rem .85rem; font: inherit; color: var(--text-primary); background: var(--surface-raised); }
+.lecturer button { cursor: pointer; font-weight: 650; }
+.lecturer button:not(:disabled):hover { border-color: var(--brand-accent); }
+.lecturer :is(input, select, button):focus-visible { outline: 2px solid var(--status-neutral); outline-offset: 3px; }
+.lecturer button:disabled { opacity: .55; cursor: not-allowed; }
+.lecturer input[type=date] { color-scheme: dark; }
+.lecturer-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.lecturer-actions button { flex: 1 1 8rem; }
+@media (min-width: 55rem) {
+  .lecturer-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+  .lecturer-room { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+}

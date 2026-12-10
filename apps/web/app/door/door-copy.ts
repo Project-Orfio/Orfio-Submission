@@ -1,0 +1,50 @@
+import type { DoorStatus } from '@orfio/contracts';
+
+export type StatusTone = 'neutral' | 'success' | 'warning' | 'danger' | 'offline';
+
+export const doorCopy = {
+  brand: 'Orfio',
+  title: 'Door tablet',
+  demoLabel: 'Simulation · development only',
+  demoTitle: 'Scenario controls',
+  demoHelp: 'Simulated feedback. No reader is connected to this preview.',
+  demoControl: 'Preview a door status',
+  demoConnected: 'Simulated feedback connected',
+  demoDisconnected: 'Simulated feedback disconnected',
+  demoDisconnect: 'Simulate disconnect',
+  demoReconnect: 'Simulate reconnect',
+  liveConnected: 'Feedback connected',
+  gateLink: {
+    online: 'Gate heartbeat received. Reader function is not verified by this signal.',
+    unknown: 'Gate connection not confirmed. Ask the lecturer if scanning fails.',
+    stale: 'Gate heartbeat overdue. Ask the lecturer for assistance.',
+    offline: 'Gate disconnect reported. Ask the lecturer for assistance.',
+  },
+  liveReconnecting: 'Reconnecting to feedback',
+  liveWaiting: 'Waiting for the active door tab. Close the other tab if needed.',
+  liveUnsupported: 'This browser cannot safely coordinate door feedback. Contact the operator.',
+  pairTitle: 'Pair this tablet',
+  pairHelp: 'Ask the operator for a one-time code.',
+  pairCode: 'Pairing code',
+  pairAction: 'Pair tablet',
+  pairWorking: 'Pairing…',
+  pairRejected: 'This code is invalid or expired. Ask for a new code.',
+  pairLimited: 'Pairing is temporarily unavailable. Contact the operator.',
+  pairNetworkError: 'Pairing could not reach the server. Try again.',
+
+  statuses: {
+    ready: { title: 'Tap your card', detail: 'Hold your university card close to the RFID reader.', tone: 'neutral' },
+    identity_pending: { title: 'Card recognized', detail: 'Waiting to confirm your passage.', tone: 'neutral' },
+    accepted: { title: 'Attendance recorded', detail: 'Your entry was confirmed and attendance credit was recorded.', tone: 'success' },
+    rfid_attendance_recorded: { title: 'Attendance recorded by card', detail: 'RFID-only mode recorded your attendance from the card tap.', tone: 'success' },
+    rfid_no_credit: { title: 'No new attendance credit', detail: 'RFID-only attendance is closed or your card has already been recorded.', tone: 'warning' },
+    allowed_no_credit: { title: 'Entry recorded', detail: 'Your passage was confirmed. No new attendance credit was added.', tone: 'warning' },
+    entry_blocked: { title: 'Entry blocked', detail: 'Entry is restricted by the lecture policy. Please check with the lecturer.', tone: 'danger' },
+    room_full: { title: 'Room full', detail: 'The room has reached capacity. Please check with the lecturer.', tone: 'warning' },
+    unknown_card: { title: 'Card not recognized', detail: 'Check that you used your university card, then try again.', tone: 'danger' },
+    scan_expired: { title: 'Scan expired', detail: 'Tap your card again to start a new scan.', tone: 'warning' },
+    unidentified_entry: { title: 'Entry without a card match', detail: 'A passage was detected. Attendance credit was not recorded.', tone: 'warning' },
+    device_offline: { title: 'Door status unavailable', detail: 'Ask the lecturer for assistance.', tone: 'offline' },
+    system_error: { title: 'System error', detail: 'The system could not confirm a result. Please check with the lecturer.', tone: 'danger' },
+  } satisfies Record<DoorStatus, { title: string; detail: string; tone: StatusTone }>,
+};

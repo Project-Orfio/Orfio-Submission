@@ -1,0 +1,21 @@
+{
+  "name": "@orfio/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=../../.env dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@orfio/contracts": "workspace:*",
+    "@orfio/core": "workspace:*",
+    "@orfio/db": "workspace:*",
+    "fastify": "5.12.8",
+    "mqtt": "5.16.1"
+  },
+  "devDependencies": {
+    "@orfio/device-simulator": "workspace:*",
+    "aedes": "1.2.0"
+  }
+}

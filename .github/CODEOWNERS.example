@@ -1,0 +1,7 @@
+# Rename this file to CODEOWNERS only after the organization team/usernames exist.
+# Recommended scalable setup:
+# * @Project-Orfio/core-devs
+# /packages/contracts/ @Project-Orfio/core-devs
+# /packages/db/ @Project-Orfio/core-devs
+# /firmware/ @Project-Orfio/core-devs
+# /.github/ @Project-Orfio/core-devs
