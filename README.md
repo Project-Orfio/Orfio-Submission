@@ -4,7 +4,7 @@
 
 This is the public university submission. It contains the full application source, database migrations, ESP32 firmware for both devices, setup tools, tests, wiring guides and project documentation.
 
-**[Download the complete source ZIP](https://github.com/Project-Orfio/Orfio-Submission/archive/refs/heads/main.zip)** · [Quick start](SETUP-QUICKSTART.md) · [Live hardware guide](docs/27-submission-demo.md)
+**[Download the complete source ZIP](https://github.com/Project-Orfio/Orfio-Submission/archive/refs/heads/main.zip)** · [Quick start](SETUP-QUICKSTART.md) · [Live hardware guide](docs/27-submission-demo.md) · [Technical showcase / viva reference](docs/SHOWCASE-VIVA-TECHNICAL-REFERENCE.md)
 
 ## 1. Project overview
 
